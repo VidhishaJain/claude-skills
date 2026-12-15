@@ -1,23 +1,27 @@
 # LinkedIn Post Writer
 
-A Claude Skill that acts as my LinkedIn coach and writer. It plans what to post and in what order, keeps a running log of planned and published posts, and writes each post about something I actually built or learnt with AI.
+A Claude Skill that works as my LinkedIn idea partner and writer. It suggests what to post, pushes back on weak ideas, and writes posts about things I actually built or learnt with AI, in my own voice rather than a LinkedIn template.
 
 The full instructions include my personal details, so this folder documents the design only.
 
 ## How it works
 
-- **Coach mode:** reads the content log, checks my upcoming deadlines, recommends a cadence and an order, and says what to skip and why
-- **Writer mode:** turns one real build into one post with a fixed shape: an opening line that stands alone, how it was built, the specifics, the result, and one question for the reader
-- **Content log:** records only what I confirm (the plan I accept and the date each post goes live) and moves the next post up when one is published
+1. **Read the log:** checks what is already published and which ideas I have agreed to
+2. **Suggest:** gives two or three post ideas to pick from, each with the skill it shows and why now. No fixed calendar
+3. **Test the idea:** says whether the idea works for a post, what is strong and what is weak, and asks about the real moment behind it, what went wrong and what a reader should take away
+4. **Agree, then draft:** writes only once we agree on the angle, the opening moment and the facts
+5. **Check:** runs its checks and the [Humanizer](../humanizer/), then makes sure the humanized draft still sounds like me
+6. **Log:** records a post only when I confirm it has gone live
 
 ## Design choices
 
-- **No fluff.** Every sentence has to carry a fact, a step, a tool, a rule or a result. No morals, no motivational lines, no claims about what "everyone" does.
-- **Real builds only.** It works from a bank of things I actually built and never inflates them beyond their real size.
-- **Two readers in mind.** Each post includes one detail a recruiter values (the tools and automation) and one an admissions reviewer values (a human sign-off step, a rule the AI must follow, a source standard).
-- **Facts checked.** Outside news and numbers are verified with a web search and linked before they go into a post.
-- **Humanized.** Every draft passes through the [Humanizer](../humanizer/) before I see it.
-- **Restraint built in.** At most three posts a week, and a skipped week beats a filler post.
+- **My voice, not a template.** The voice rules come from my own published posts and the edits I made to Claude's drafts: open with a real personal moment, get to the build within the first three lines, flowing sentences instead of clipped one-liners, every term explained for someone outside tech, and one honest aside.
+- **Show the how.** Posts lean on what I actually did: the Python, the APIs, the connectors, what broke and how I fixed it.
+- **Two readers in mind.** Each post carries one detail a recruiter values (the tools and the automation) and one an admissions reviewer values (a human sign-off step, a rule the AI must follow, a source standard), stated as facts, never aimed at either reader.
+- **Real builds only.** Each build is described at its real size, with the right tense and counts. If a detail is missing, it asks.
+- **Facts checked.** Outside news and numbers are confirmed with a web search and linked before they go in.
+- **Things it steers away from:** client names, application updates before outcomes are known, hot takes, engagement bait and filler posts. A gap beats a weak post.
+- **Plain text to paste.** About 150 to 250 words, one version, no hashtags or markdown, with the word count run in code and a short list of anything to verify before posting.
 
 ## Author
 

@@ -2,8 +2,6 @@
 
 Seven custom Skills I built for Claude to handle recurring work the same way every time. Each one writes down a standard I used to repeat in every conversation: how to ask questions, what to check, and what the AI must never do.
 
-Built with Claude, without writing a single line of code.
-
 ## The Skills
 
 | Skill | What it does | In this repo |
@@ -12,8 +10,8 @@ Built with Claude, without writing a single line of code.
 | [Sanity Check](sanity-check/) | Stress-tests any piece of work in eleven layers, logic first and wording last, and returns a verdict with fixes | Full Skill |
 | [Humanizer](humanizer/) | Checks every draft against Wikipedia's "Signs of AI writing" guide and rewrites what reads as machine-made | Full Skill |
 | [CV Writer](cv-writer/) | Tailors a CV to one job or programme, passes applicant tracking systems and never invents a fact | Design only |
-| [LinkedIn Post Writer](linkedin-post-writer/) | Plans and writes LinkedIn posts about AI builds, with a running log of what is planned and published | Design only |
-| [College Application Writer](college-application-writer/) | Drafts paste-ready answers to application questions, working like a study abroad consultant | Design only |
+| [LinkedIn Post Writer](linkedin-post-writer/) | Suggests post ideas and writes LinkedIn posts about AI builds in my own voice, with a log of what is published | Design only |
+| [College Application Writer](college-application-writer/) | Drafts paste-ready answers to college and scholarship application questions, working like a study abroad consultant | Design only |
 | [Compare Links](compare-links/) | Compares programmes, scholarships or jobs from official sources only and ranks them against a profile | Design only |
 
 The AI Capability Assessment, Sanity Check and Humanizer are generic, so the full Skills are here for anyone to use. The other four contain my personal details, so their folders document the design, not the instructions.
@@ -33,7 +31,7 @@ A Skill is a folder with a `SKILL.md` file. The file starts with a name and a on
 
 ## Status
 
-Built September to November 2026. All seven are in use.
+Built September to November 2026, with the LinkedIn Post Writer and College Application Writer updated in December 2026. All seven are in use.
 
 ## Author
 
