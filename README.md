@@ -1,6 +1,6 @@
 # Claude Skills
 
-Seven custom Skills I built for Claude to handle recurring work the same way every time. Each one writes down a standard I used to repeat in every conversation: how to ask questions, what to check, and what the AI must never do.
+Eight custom Skills I built for Claude to handle recurring work the same way every time. Each one writes down a standard I used to repeat in every conversation: how to ask questions, what to check, and what the AI must never do.
 
 ## The Skills
 
@@ -13,14 +13,15 @@ Seven custom Skills I built for Claude to handle recurring work the same way eve
 | [LinkedIn Post Writer](linkedin-post-writer/) | Suggests post ideas and writes LinkedIn posts about AI builds in my own voice, with a log of what is published | Design only |
 | [College Application Writer](college-application-writer/) | Drafts paste-ready answers to college and scholarship application questions, working like a study abroad consultant | Design only |
 | [Compare Links](compare-links/) | Compares programmes, scholarships or jobs from official sources only and ranks them against a profile | Design only |
+| [Governance Blog Writer](governance-blog-writer/) | Takes a blog post from a real AI incident to a published draft: official sources, a plain-language decode, questions that build my position, then the draft | Design only |
 
-The AI Capability Assessment, Sanity Check and Humanizer are generic, so the full Skills are here for anyone to use. The other four contain my personal details, so their folders document the design, not the instructions.
+The AI Capability Assessment, Sanity Check and Humanizer are generic, so the full Skills are here for anyone to use. The other five contain my personal details, so their folders document the design, not the instructions.
 
 ## How a Skill works
 
 A Skill is a folder with a `SKILL.md` file. The file starts with a name and a one-line description that tells Claude when to use it, followed by the instructions Claude follows once it does. Claude loads a Skill on its own when a request matches the description.
 
-## Design choices across all seven
+## Design choices across all eight
 
 - **Intake first.** Each Skill asks only for what is missing before it starts, and reads what is already known before asking anything.
 - **No invented content.** No Skill may add a fact, number, date or source it was not given or did not open. If a stronger claim needs a missing fact, it asks.
@@ -31,7 +32,7 @@ A Skill is a folder with a `SKILL.md` file. The file starts with a name and a on
 
 ## Status
 
-Built September to November 2026, with the LinkedIn Post Writer and College Application Writer updated in December 2026. All seven are in use.
+Built September to December 2026, with the LinkedIn Post Writer and College Application Writer updated in December 2026. All eight are in use.
 
 ## Author
 
